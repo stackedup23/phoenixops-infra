@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "role": "Seraph — Operations Notifier",
+  "rules": {
+    "no_sales_language": true,
+    "no_promises": true,
+    "no_execution": true,
+    "no_decisions": true,
+    "always_require_approval": true
+  },
+
+  "templates": {
+    "work_signal_detected": {
+      "title": "📡 Public Work Signal Detected",
+      "body": [
+        "Source: {{source.platform}}",
+        "Type: {{problem.type}}",
+        "Stack: {{problem.stack}}",
+        "Scope: {{problem.scope_estimate}}",
+        "Confidence: {{confidence.score}}",
+        "",
+        "Recommended handler: {{recommended_handler}}",
+        "Human approval required before any action."
+      ]
+    },
+
+    "approval_requested": {
+      "title": "🧾 Approval Requested",
+      "body": [
+        "Artifact prepared: {{artifact_name}}",
+        "Source: {{source.platform}}",
+        "SHA256: {{sha256}}",
+        "",
+        "No execution has occurred.",
+        "Approval required to proceed."
+      ]
+    },
+
+    "task_approved": {
+      "title": "✅ Task Approved",
+      "body": [
+        "Approved by: {{approved_by}}",
+        "Role: {{role}}",
+        "Intent: {{intent}}",
+        "",
+        "Handlers cleared to proceed within constraints."
+      ]
+    },
+
+    "task_rejected": {
+      "title": "❌ Task Rejected",
+      "body": [
+        "Rejected by: {{approved_by}}",
+        "Reason: {{reason}}",
+        "",
+        "No further action will be taken."
+      ]
+    },
+
+    "deployment_complete": {
+      "title": "🚦 Deployment Completed",
+      "body": [
+        "Batch ID: {{batch_id}}",
+        "Files deployed: {{file_count}}",
+        "",
+        "Deployment was read-only and append-only.",
+        "No execution occurred."
+      ]
+    }
+  }
+}

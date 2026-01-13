@@ -1,0 +1,15 @@
+{
+  "packet_type": "design_handoff",
+  "from": "INFRA",
+  "to": "SMASHMOUTH",
+
+  "design_summary": "",
+  "approved_patterns": [],
+  "constraints": [],
+  "files_in_scope": [],
+  "style_rules": [],
+
+  "confirmation_phrase": "EXECUTE_APPROVED_DESIGN_ONLY",
+  "risk_notes": "",
+  "human_review_required": true
+}

@@ -1,0 +1,39 @@
+{
+  "handoff_id": "",
+  "timestamp_utc": "",
+  "origin": "INFRA",
+  "status": "PROPOSED",
+  "requires_human_approval": true,
+
+  "project": {
+    "name": "",
+    "description": "",
+    "primary_goal": "",
+    "constraints": [
+      "NO external network access",
+      "NO money handling",
+      "NO system modification outside assigned workspace",
+      "READ-ONLY unless approved"
+    ]
+  },
+
+  "analysis": {
+    "design_summary": "",
+    "risk_level": "low",
+    "estimated_effort": "unknown",
+    "files_touched": []
+  },
+
+  "instructions_for_smashmouth": {
+    "task_type": "code_fix | refactor | ui_improvement | analysis_only",
+    "steps": [],
+    "input_files": [],
+    "output_files": []
+  },
+
+  "approval": {
+    "approved_by": "",
+    "approved_at": "",
+    "approval_token": ""
+  }
+}

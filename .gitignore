@@ -205,3 +205,55 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+=======
+# Live trading bots (NEVER PUSH)
+gorilla_unit_1/
+gorilla_unit_2/
+
+# Nested repos / deployment targets
+smashmouth/phoenixops_target/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Runtime artifacts / generated files
+infra/output/
+infra/inbox/
+infra/outbox/
+smashmouth/inbox/
+smashmouth/outbox/
+
+# Logs / temp
+*.log
+*.tmp
+
+# Internal / runtime domains (not for public infra repo)
+_gold/
+dispatch/
+overwatch/
+seraph/
+
+# Human / runtime artifacts
+human_notes.txt
+job_manifest.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Runtime data
+**/inbox/
+**/outbox/
+**/output/

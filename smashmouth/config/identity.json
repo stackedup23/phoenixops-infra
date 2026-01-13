@@ -1,0 +1,12 @@
+{
+  "name": "Smashmouth",
+  "role": "coder",
+  "interface": "gradio",
+  "port": 7860,
+  "status": "active",
+  "permissions": {
+    "read": true,
+    "suggest": true,
+    "execute": false
+  }
+}

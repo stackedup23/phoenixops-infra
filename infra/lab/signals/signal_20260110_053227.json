@@ -1,0 +1,32 @@
+{
+  "signal": {
+    "id": "b005e2a0-b096-438a-8000-da702cdeddf5",
+    "detected_at": "2026-01-10T05:32:27.373519Z",
+    "source": {
+      "platform": "github",
+      "url": "https://github.com/example/repo/issues/123",
+      "visibility": "public_only"
+    },
+    "problem": {
+      "type": "ui_fix",
+      "summary": "Button alignment broken on mobile",
+      "stack": [
+        "react",
+        "tailwind"
+      ],
+      "scope_estimate": "small"
+    },
+    "confidence": {
+      "score": 0.82,
+      "reasoning": "Isolated UI issue with clear reproduction steps"
+    },
+    "constraints": {
+      "no_auth": true,
+      "no_payment": true,
+      "no_client_contact": true,
+      "read_only_source": true
+    },
+    "recommended_handler": "smashmouth",
+    "approval_required": true
+  }
+}

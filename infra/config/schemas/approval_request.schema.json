@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "required": [
+    "request_id",
+    "agent",
+    "summary",
+    "scope",
+    "constraints",
+    "risk",
+    "timestamp"
+  ],
+  "properties": {
+    "request_id": { "type": "string" },
+    "agent": { "type": "string" },
+    "summary": { "type": "string" },
+    "scope": { "type": "string" },
+    "constraints": { "type": "array", "items": { "type": "string" } },
+    "risk": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" }
+  }
+}

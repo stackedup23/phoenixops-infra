@@ -1,0 +1,12 @@
+{
+  "feeds": [
+    {
+      "name": "github_issues_ui",
+      "type": "github_search",
+      "query": "label:bug label:ui state:open",
+      "visibility": "public_only",
+      "rate_limit": "low",
+      "enabled": true
+    }
+  ]
+}

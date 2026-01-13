@@ -1,0 +1,692 @@
+{
+  "scanner": "smashmouth",
+  "mode": "read-only",
+  "timestamp": "2026-01-11T05:17:20.936798Z",
+  "summary": {
+    "total_files": 164,
+    "extensions": {
+      ".cjs": 3,
+      "none": 14,
+      ".json": 3,
+      ".yaml": 1,
+      ".md": 1,
+      ".example": 1,
+      ".ts": 5,
+      ".txt": 1,
+      ".png": 43,
+      ".xml": 1,
+      ".svg": 2,
+      ".tsx": 38,
+      ".pdf": 8,
+      ".ico": 1,
+      ".css": 2,
+      ".jpeg": 15,
+      ".jpg": 1,
+      ".webp": 5,
+      ".html": 1,
+      ".js": 1,
+      ".sample": 14,
+      ".rev": 1,
+      ".idx": 1,
+      ".pack": 1
+    }
+  },
+  "files": [
+    {
+      "path": "tailwind.config.cjs",
+      "size": 2329
+    },
+    {
+      "path": ".gitignore",
+      "size": 939
+    },
+    {
+      "path": "package.json",
+      "size": 1175
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "size": 61553
+    },
+    {
+      "path": "README.md",
+      "size": 2429
+    },
+    {
+      "path": "next.config.cjs",
+      "size": 5069
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 1281
+    },
+    {
+      "path": "postcss.config.cjs",
+      "size": 83
+    },
+    {
+      "path": "LICENSE",
+      "size": 1068
+    },
+    {
+      "path": ".env.example",
+      "size": 1615
+    },
+    {
+      "path": "vercel.json",
+      "size": 793
+    },
+    {
+      "path": "tailwind.config.ts",
+      "size": 2076
+    },
+    {
+      "path": "public/robots.txt",
+      "size": 1046
+    },
+    {
+      "path": "public/.gitignore",
+      "size": 8
+    },
+    {
+      "path": "public/logo.png",
+      "size": 87014
+    },
+    {
+      "path": "public/sitemap.xml",
+      "size": 6864
+    },
+    {
+      "path": "public/next.svg",
+      "size": 1375
+    },
+    {
+      "path": "public/vercel.svg",
+      "size": 629
+    },
+    {
+      "path": "components/StripeButton.tsx",
+      "size": 1254
+    },
+    {
+      "path": "components/Modal.tsx",
+      "size": 1485
+    },
+    {
+      "path": "verifications/osha30.pdf",
+      "size": 119772
+    },
+    {
+      "path": "verifications/drugs-awareness.pdf",
+      "size": 119766
+    },
+    {
+      "path": "verifications/fema-hazmat.pdf",
+      "size": 353695
+    },
+    {
+      "path": "verifications/intro-osha.pdf",
+      "size": 119723
+    },
+    {
+      "path": "app/favicon.ico",
+      "size": 25931
+    },
+    {
+      "path": "app/layout.tsx",
+      "size": 643
+    },
+    {
+      "path": "app/page.tsx",
+      "size": 8633
+    },
+    {
+      "path": "app/globals.css",
+      "size": 5247
+    },
+    {
+      "path": ".git/config",
+      "size": 262
+    },
+    {
+      "path": ".git/HEAD",
+      "size": 21
+    },
+    {
+      "path": ".git/index",
+      "size": 14610
+    },
+    {
+      "path": ".git/packed-refs",
+      "size": 112
+    },
+    {
+      "path": ".git/description",
+      "size": 73
+    },
+    {
+      "path": "public/images/creations/chelse2.png",
+      "size": 93515
+    },
+    {
+      "path": "public/images/creations/bluelei.jpeg",
+      "size": 112709
+    },
+    {
+      "path": "public/images/creations/blackflower.jpeg",
+      "size": 237511
+    },
+    {
+      "path": "public/images/creations/afteryard1.jpeg",
+      "size": 315239
+    },
+    {
+      "path": "public/images/creations/redflowers.jpeg",
+      "size": 142974
+    },
+    {
+      "path": "public/images/creations/lei-red.jpg",
+      "size": 146804
+    },
+    {
+      "path": "public/images/creations/worktrucks.jpeg",
+      "size": 164029
+    },
+    {
+      "path": "public/images/creations/beforeyrd.jpeg",
+      "size": 357349
+    },
+    {
+      "path": "public/images/creations/afteryard3.jpeg",
+      "size": 200024
+    },
+    {
+      "path": "public/images/creations/chelse.png",
+      "size": 78044
+    },
+    {
+      "path": "public/images/creations/seasonalreef.jpeg",
+      "size": 199799
+    },
+    {
+      "path": "public/images/creations/redsilverflowers.jpeg",
+      "size": 97215
+    },
+    {
+      "path": "public/images/creations/beforeyard2.jpeg",
+      "size": 205397
+    },
+    {
+      "path": "public/images/creations/flowersredbundle.jpeg",
+      "size": 110872
+    },
+    {
+      "path": "public/images/creations/beforeyard1.jpeg",
+      "size": 287356
+    },
+    {
+      "path": "public/images/creations/zebraflowers.jpeg",
+      "size": 199364
+    },
+    {
+      "path": "public/images/creations/bluegold.jpeg",
+      "size": 141407
+    },
+    {
+      "path": "public/images/creations/afteryard2.jpeg",
+      "size": 390470
+    },
+    {
+      "path": "public/assets/certs/osha30.pdf",
+      "size": 119772
+    },
+    {
+      "path": "public/assets/certs/drugs-awareness.pdf",
+      "size": 119766
+    },
+    {
+      "path": "public/assets/certs/fema-hazmat.pdf",
+      "size": 353695
+    },
+    {
+      "path": "public/assets/certs/diploma.png",
+      "size": 3500081
+    },
+    {
+      "path": "public/assets/certs/intro-osha.pdf",
+      "size": 119723
+    },
+    {
+      "path": "public/assets/logos/reaper.png",
+      "size": 6453250
+    },
+    {
+      "path": "public/assets/logos/bingo.png",
+      "size": 7497017
+    },
+    {
+      "path": "public/assets/logos/bird-logo3.png",
+      "size": 4765734
+    },
+    {
+      "path": "public/assets/logos/logo.png",
+      "size": 6234947
+    },
+    {
+      "path": "public/assets/logos/candace-creations.webp",
+      "size": 1368436
+    },
+    {
+      "path": "public/assets/logos/overwatch.png",
+      "size": 10367905
+    },
+    {
+      "path": "public/assets/logos/mia.png",
+      "size": 6798248
+    },
+    {
+      "path": "public/assets/logos/phoenix-logo.png",
+      "size": 5152341
+    },
+    {
+      "path": "public/assets/logos/bird-logo2.png",
+      "size": 5152341
+    },
+    {
+      "path": "public/assets/logos/lyra.png",
+      "size": 7135651
+    },
+    {
+      "path": "public/assets/logos/felix.png",
+      "size": 7371089
+    },
+    {
+      "path": "public/assets/partners/twilio.png",
+      "size": 574198
+    },
+    {
+      "path": "public/assets/partners/google.png",
+      "size": 704932
+    },
+    {
+      "path": "public/assets/partners/stripe.png",
+      "size": 491949
+    },
+    {
+      "path": "public/assets/partners/phoenix.png",
+      "size": 705881
+    },
+    {
+      "path": "public/assets/partners/proton.png",
+      "size": 1109398
+    },
+    {
+      "path": "public/assets/partners/mongo.png",
+      "size": 968822
+    },
+    {
+      "path": "public/assets/bots/reaper.png",
+      "size": 1506922
+    },
+    {
+      "path": "public/assets/bots/bingo.png",
+      "size": 1519300
+    },
+    {
+      "path": "public/assets/bots/lockdwn.png",
+      "size": 2798767
+    },
+    {
+      "path": "public/assets/bots/lockdown.png",
+      "size": 2798767
+    },
+    {
+      "path": "public/assets/bots/ops.png",
+      "size": 470341
+    },
+    {
+      "path": "public/assets/bots/lira.png",
+      "size": 1423477
+    },
+    {
+      "path": "public/assets/bots/mia.png",
+      "size": 1496595
+    },
+    {
+      "path": "public/assets/bots/torch.png",
+      "size": 1865357
+    },
+    {
+      "path": "public/assets/bots/felix.png",
+      "size": 1392940
+    },
+    {
+      "path": "public/assets/community /spirit.png",
+      "size": 3211951
+    },
+    {
+      "path": "public/assets/community /lets-eat.png",
+      "size": 3066529
+    },
+    {
+      "path": "public/assets/community /j-felix.png",
+      "size": 3615309
+    },
+    {
+      "path": "public/assets/creations/lei-red.webp",
+      "size": 51946
+    },
+    {
+      "path": "public/assets/creations/bluelei.webp",
+      "size": 53914
+    },
+    {
+      "path": "public/assets/creations/zebraflowers.webp",
+      "size": 68254
+    },
+    {
+      "path": "public/assets/creations/blackflower.webp",
+      "size": 100046
+    },
+    {
+      "path": "public/assets/logos/stripe_ready/reaper.png",
+      "size": 8025801
+    },
+    {
+      "path": "public/assets/logos/stripe_ready/bingo.png",
+      "size": 9470631
+    },
+    {
+      "path": "public/assets/logos/stripe_ready/mia.png",
+      "size": 4815681
+    },
+    {
+      "path": "public/assets/logos/stripe_ready/lyra.png",
+      "size": 8646196
+    },
+    {
+      "path": "public/assets/logos/stripe_ready/felix.png",
+      "size": 9359426
+    },
+    {
+      "path": "public/assets/logos/optimized/reaper.png",
+      "size": 1165877
+    },
+    {
+      "path": "public/assets/logos/optimized/bingo.png",
+      "size": 1412306
+    },
+    {
+      "path": "public/assets/logos/optimized/logo.png",
+      "size": 335527
+    },
+    {
+      "path": "public/assets/logos/optimized/mia.png",
+      "size": 856950
+    },
+    {
+      "path": "public/assets/logos/optimized/lyra.png",
+      "size": 1261119
+    },
+    {
+      "path": "public/assets/logos/optimized/felix.png",
+      "size": 1300140
+    },
+    {
+      "path": "app/certifications/page.tsx",
+      "size": 8320
+    },
+    {
+      "path": "app/readme/page.tsx",
+      "size": 5588
+    },
+    {
+      "path": "app/about/test-tailwind.html",
+      "size": 37
+    },
+    {
+      "path": "app/about/page.tsx",
+      "size": 5123
+    },
+    {
+      "path": "app/components/SystemMonitor.tsx",
+      "size": 1080
+    },
+    {
+      "path": "app/components/SystemChatter.tsx",
+      "size": 1571
+    },
+    {
+      "path": "app/components/Navbar.tsx",
+      "size": 4926
+    },
+    {
+      "path": "app/components/Button.tsx",
+      "size": 858
+    },
+    {
+      "path": "app/components/Card.tsx",
+      "size": 787
+    },
+    {
+      "path": "app/components/Terminal.tsx",
+      "size": 589
+    },
+    {
+      "path": "app/dossier/page.tsx",
+      "size": 4964
+    },
+    {
+      "path": "app/policies/page.tsx",
+      "size": 2535
+    },
+    {
+      "path": "app/partners/page.tsx",
+      "size": 4215
+    },
+    {
+      "path": "app/revenue/page.tsx",
+      "size": 11040
+    },
+    {
+      "path": "app/robotics/page.tsx",
+      "size": 3989
+    },
+    {
+      "path": "app/contact/page.tsx",
+      "size": 3331
+    },
+    {
+      "path": "app/bots/page.tsx",
+      "size": 8599
+    },
+    {
+      "path": "app/creations/candace-sky.css",
+      "size": 1267
+    },
+    {
+      "path": "app/creations/page.tsx",
+      "size": 4622
+    },
+    {
+      "path": "app/api/checkout/route.ts",
+      "size": 2061
+    },
+    {
+      "path": "app/api/health/route.ts",
+      "size": 702
+    },
+    {
+      "path": "app/api/logs/route.ts",
+      "size": 1888
+    },
+    {
+      "path": "app/api/core/route.ts",
+      "size": 528
+    },
+    {
+      "path": "app/contact/success/page.tsx",
+      "size": 2747
+    },
+    {
+      "path": "app/contact/verify/page.tsx",
+      "size": 536
+    },
+    {
+      "path": "app/contact/cancel/page.tsx",
+      "size": 917
+    },
+    {
+      "path": "app/bots/bingo/page.tsx",
+      "size": 4720
+    },
+    {
+      "path": "app/bots/felix/page.tsx",
+      "size": 4193
+    },
+    {
+      "path": "app/bots/reaper/page.tsx",
+      "size": 4700
+    },
+    {
+      "path": "app/bots/lira/page.tsx",
+      "size": 4843
+    },
+    {
+      "path": "app/bots/lockdown/page.tsx",
+      "size": 4698
+    },
+    {
+      "path": "app/bots/mia/page.tsx",
+      "size": 4448
+    },
+    {
+      "path": "app/bots/torch/page.tsx",
+      "size": 4722
+    },
+    {
+      "path": "app/bots/bingo/dossier/page.tsx",
+      "size": 5507
+    },
+    {
+      "path": "app/bots/felix/dossier/page.tsx",
+      "size": 4829
+    },
+    {
+      "path": "app/bots/reaper/dossier/page.tsx",
+      "size": 4271
+    },
+    {
+      "path": "app/bots/lira/dossier/page.tsx",
+      "size": 5369
+    },
+    {
+      "path": "app/bots/lockdown/dossier/page.tsx",
+      "size": 4172
+    },
+    {
+      "path": "app/bots/mia/dossier/page.tsx",
+      "size": 4173
+    },
+    {
+      "path": "app/bots/torch/dossier/page.tsx",
+      "size": 5586
+    },
+    {
+      "path": "backend/Core/engine.js",
+      "size": 1105
+    },
+    {
+      "path": ".git/info/exclude",
+      "size": 240
+    },
+    {
+      "path": ".git/logs/HEAD",
+      "size": 188
+    },
+    {
+      "path": ".git/hooks/push-to-checkout.sample",
+      "size": 2783
+    },
+    {
+      "path": ".git/hooks/post-update.sample",
+      "size": 189
+    },
+    {
+      "path": ".git/hooks/pre-receive.sample",
+      "size": 544
+    },
+    {
+      "path": ".git/hooks/sendemail-validate.sample",
+      "size": 2308
+    },
+    {
+      "path": ".git/hooks/fsmonitor-watchman.sample",
+      "size": 4726
+    },
+    {
+      "path": ".git/hooks/applypatch-msg.sample",
+      "size": 478
+    },
+    {
+      "path": ".git/hooks/pre-push.sample",
+      "size": 1374
+    },
+    {
+      "path": ".git/hooks/pre-commit.sample",
+      "size": 1643
+    },
+    {
+      "path": ".git/hooks/pre-merge-commit.sample",
+      "size": 416
+    },
+    {
+      "path": ".git/hooks/prepare-commit-msg.sample",
+      "size": 1492
+    },
+    {
+      "path": ".git/hooks/commit-msg.sample",
+      "size": 896
+    },
+    {
+      "path": ".git/hooks/pre-applypatch.sample",
+      "size": 424
+    },
+    {
+      "path": ".git/hooks/pre-rebase.sample",
+      "size": 4898
+    },
+    {
+      "path": ".git/hooks/update.sample",
+      "size": 3650
+    },
+    {
+      "path": ".git/objects/pack/pack-8598315a3f6a9ef607377b2c429b439fca27f669.rev",
+      "size": 1460
+    },
+    {
+      "path": ".git/objects/pack/pack-8598315a3f6a9ef607377b2c429b439fca27f669.idx",
+      "size": 10928
+    },
+    {
+      "path": ".git/objects/pack/pack-8598315a3f6a9ef607377b2c429b439fca27f669.pack",
+      "size": 144471753
+    },
+    {
+      "path": ".git/logs/refs/heads/main",
+      "size": 188
+    },
+    {
+      "path": ".git/logs/refs/remotes/origin/HEAD",
+      "size": 188
+    },
+    {
+      "path": ".git/refs/heads/main",
+      "size": 41
+    },
+    {
+      "path": ".git/refs/remotes/origin/HEAD",
+      "size": 30
+    }
+  ]
+}

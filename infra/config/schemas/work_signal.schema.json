@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "description": "Defines what constitutes a valid public work signal",
+
+  "signal": {
+    "id": "string",
+    "detected_at": "ISO-8601 timestamp",
+    "source": {
+      "platform": "github | stackoverflow | reddit | job_board",
+      "url": "string",
+      "visibility": "public_only"
+    },
+    "problem": {
+      "type": "bug | ui_fix | refactor | config_issue | unknown",
+      "summary": "short human-readable description",
+      "stack": ["language", "framework", "tooling"],
+      "scope_estimate": "tiny | small | medium | large"
+    },
+    "confidence": {
+      "score": "0.0 - 1.0",
+      "reasoning": "why the bot believes this is solvable"
+    },
+    "constraints": {
+      "no_auth": true,
+      "no_payment": true,
+      "no_client_contact": true,
+      "read_only_source": true
+    },
+    "recommended_handler": "smashmouth | infra | silver | reaper | unknown",
+    "approval_required": true
+  },
+
+  "invariants": {
+    "bots_do_not_execute": true,
+    "humans_approve_all_tasks": true,
+    "no_money_handling": true,
+    "no_impersonation": true
+  }
+}

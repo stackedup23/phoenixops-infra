@@ -1,0 +1,20 @@
+{
+  "execution_allowed": false,
+  "network_access": false,
+
+  "filesystem_write_scope": [
+    "/home/felix/HANGAR/smashmouth/outbox",
+    "/home/felix/HANGAR/infra/inbox",
+    "/home/felix/HANGAR/infra/approved",
+    "/home/felix/HANGAR/infra/deployed",
+    "/home/felix/HANGAR/infra/manifests"
+  ],
+
+  "human_confirmation_required": true,
+
+  "enforcement": {
+    "auto_reject_on_violation": true,
+    "log_all_actions": true,
+    "require_manifest": true
+  }
+}

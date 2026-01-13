@@ -1,0 +1,11 @@
+{
+  "channel": "BUILD_OPS",
+  "purpose": "INFRA + Smashmouth + Overwatch approvals",
+  "bot_token": "8235790396:AAHvYNZ6cNJMkx_M3ilgpYW4zJpiqCiJBqI",
+  "chat_id": "8166355482",
+  "rules": [
+    "NO auto execution",
+    "Approval required before status=APPROVED",
+    "Logs only, no commands from Telegram"
+  ]
+}

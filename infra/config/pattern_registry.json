@@ -1,0 +1,29 @@
+{
+  "registry_version": "1.0",
+  "patterns": [
+    {
+      "name": "neon_tech",
+      "use_cases": ["portfolio", "ai_tools", "developer_brand"],
+      "strengths": ["visual impact", "brand identity"],
+      "risks": ["accessibility", "overuse"],
+      "score_weights": {
+        "ux": 0.3,
+        "performance": 0.2,
+        "brand": 0.4,
+        "maintainability": 0.1
+      }
+    },
+    {
+      "name": "minimal_corporate",
+      "use_cases": ["business_site", "saas", "enterprise"],
+      "strengths": ["clarity", "trust"],
+      "risks": ["boring"],
+      "score_weights": {
+        "ux": 0.4,
+        "performance": 0.3,
+        "brand": 0.2,
+        "maintainability": 0.1
+      }
+    }
+  ]
+}
